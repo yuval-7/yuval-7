@@ -4,9 +4,9 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yuval--7.github.io-3B82F6?style=flat-square&logo=githubpages&logoColor=white)](https://yuval-7.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuval%20Verma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuval-verma-50895b274)
-[![GitHub](https://img.shields.io/badge/GitHub-yuval--7-161B22?style=flat-square&logo=github&logoColor=white)](https://github.com/yuval-7)
+<a href="https://yuval-7.github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/yuval-verma-50895b274"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>&nbsp;
+<a href="https://github.com/yuval-7"><img src="./assets/btn-github.svg" alt="GitHub" height="44"/></a>
 
 </div>
 
